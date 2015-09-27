@@ -1,5 +1,26 @@
 # How to build your own `Mini Wolke`
-1. Make sure you have all needed [tools and materials](https://github.com/philenius/MiniWolke/wiki/Tools-&-Materials).
-2. ...
 
-**Further information is coming soon ...**
+1. Make sure you have all needed [tools and materials](https://github.com/philenius/MiniWolke/wiki/Tools-&-Materials).
+
+2. Connect the RGB LED ring to the Arduino using a soldering iron and tin-solder.
+
+  On the Arduino side:
+  * Power on `+` (white wire)
+  * Ground on `-` (brown wire)
+  * Data on pin `5` (green wire)
+
+  ![Arduino](pictures/Arduino.jpg)
+
+  The RGB LED ring has 4 pins of which you need only 3:
+  * The green wire goes to the pin `DI` which stands for digital input.
+  * The white wire goes to `5V` pin.
+  * The brown wire goes to `GND` which stands for GROUND.
+
+  ![LED Ring](pictures/LEDRing.jpg)
+
+3. Connect your Arduino with your PC. Open the Arduino sketch `ArduinoSketch.ino` from the repository in your Arduino IDE. Finally, upload the sketch to your Arduino.
+
+4. Glue the polyester fiberfill onto your lampion to make it look like a real cloud.
+5. Connect the charger to the Arduino respectively to the TTL adapter (if you use an Arduino LilyPad). The microcontroller should start running the sketch you uploaded before and light up.
+
+**You're done ...**

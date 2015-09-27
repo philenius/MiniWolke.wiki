@@ -6,11 +6,11 @@
 ### Arduino
 I suggest to buy an Arduino [LilyPad](https://www.arduino.cc/en/Main/ArduinoBoardLilyPad) as it's small, cheap and round as the lampion. You can get it for 8 € from Amazon.
 
-![Arduino LilyPad main board version](https://www.arduino.cc/en/uploads/Main/LilyPad_5.jpg)
+![Arduino LilyPad main board version](pictures/LilyPad.jpg)
 
 If you take the `LilyPad main board` version (which offers no miro USB port), then you will need a FTDI USB-Serial-Converter in order to program the microcontroller.
 
-![TTL adapter](http://static3.watterott.com/20111055_1.jpg)
+![TTL adapter](pictures/TTLAdapter.jpg)
 
 Here's a list of adapters that you can use:
   * [FTDI USB-Serial-Converter](http://www.watterott.com/en/FTDI-Breakout-Reloaded-V2)
