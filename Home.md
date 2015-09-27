@@ -9,14 +9,14 @@
   * Ground on `-` (brown wire)
   * Data on pin `5` (green wire)
 
-  ![Arduino](pictures/Arduino.jpg)
+  ![Arduino](https://github.com/philenius/MiniWolke/wiki/pictures/Arduino.jpg)
 
   The RGB LED ring has 4 pins of which you need only 3:
   * The green wire goes to the pin `DI` which stands for digital input.
   * The white wire goes to `5V` pin.
   * The brown wire goes to `GND` which stands for GROUND.
 
-  ![LED Ring](pictures/LEDRing.jpg)
+  ![LED Ring](https://github.com/philenius/MiniWolke/wiki/pictures/LEDRing.jpg)
 
 3. Connect your Arduino with your PC. Open the Arduino sketch `ArduinoSketch.ino` from the repository in your Arduino IDE. Finally, upload the sketch to your Arduino.
 
