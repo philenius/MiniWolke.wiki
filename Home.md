@@ -9,7 +9,7 @@
   * Ground on `-` (brown wire)
   * Data on pin `5` (green wire)
 
-  ![Arduino](https://github.com/philenius/MiniWolke/wiki/pictures/Arduino.jpg)
+  ![Arduino](https://github.com/philenius/MiniWolke/wiki/pictures/Arduino.JPG)
 
   The RGB LED ring has 4 pins of which you need only 3:
   * The green wire goes to the pin `DI` which stands for digital input.
