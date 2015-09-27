@@ -4,7 +4,7 @@
 
 # Materials
 ### Arduino
-I suggest to buy an Arduino [LilyPad](https://www.arduino.cc/en/Main/ArduinoBoardLilyPad) as it's small, cheap and round as the lampion. You can get it for 8 € from Amazon.
+I suggest to buy an Arduino [LilyPad](https://www.arduino.cc/en/Main/ArduinoBoardLilyPad) as it's small, cheap and round as a lampion. You can get it for 8 € from Amazon.
 
 ![Arduino LilyPad main board version](pictures/LilyPad.jpg)
 
