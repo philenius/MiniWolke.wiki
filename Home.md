@@ -16,9 +16,9 @@
   * The white wire goes to `5V` pin.
   * The brown wire goes to `GND` which stands for GROUND.
 
-By the way, you can string together many many RGB LED rings using the `DO` pin connecting it to the `DI` of another ring.
-
   ![LED Ring](https://github.com/philenius/MiniWolke/wiki/pictures/LEDRing.jpg)
+
+By the way, you can string together many many RGB LED rings using the `DO` pin connecting it to the `DI` of another ring.
 
 3. Connect your Arduino with your PC. Open the Arduino sketch `ArduinoSketch.ino` from the repository in your Arduino IDE. Finally, upload the sketch to your Arduino.
 
