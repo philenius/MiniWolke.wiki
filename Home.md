@@ -18,11 +18,11 @@
 
   ![LED Ring](https://github.com/philenius/MiniWolke/wiki/pictures/LEDRing.jpg)
 
-By the way, you can string together many many RGB LED rings using the `DO` pin connecting it to the `DI` of another ring.
-
 3. Connect your Arduino with your PC. Open the Arduino sketch `ArduinoSketch.ino` from the repository in your Arduino IDE. Finally, upload the sketch to your Arduino.
 
 4. Glue the polyester fiberfill onto your lampion to make it look like a real cloud.
 5. Connect the charger to the Arduino respectively to the TTL adapter (if you use an Arduino LilyPad). The microcontroller should start running the sketch you uploaded before and light up.
 
 **You're done ...**
+
+By the way, you can string together many many RGB LED rings using the `DO` pin connecting it to the `DI` of another ring.
