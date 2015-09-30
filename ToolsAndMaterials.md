@@ -5,11 +5,11 @@
 # Materials
 The cost for all materials is approximately 55 €. 
 ### Arduino
-I suggest to buy an Arduino [LilyPad](https://www.arduino.cc/en/Main/ArduinoBoardLilyPad) as it's small, cheap and round as a lampion. You can get it for 8 € from Amazon.
+I suggest to buy an Arduino [LilyPad](https://www.arduino.cc/en/Main/ArduinoBoardLilyPad) as it's small, cheap and round as a lampion. You can get it for 8 € from Amazon. (~ 8 €)
 
 ![Arduino LilyPad main board version](pictures/LilyPad.jpg)
 
-If you take the `LilyPad main board` version (which offers no miro USB port), then you will need a FTDI USB-Serial-Converter in order to program the microcontroller.
+If you take the `LilyPad main board` version (which offers no miro USB port), then you will need a FTDI USB-Serial-Converter in order to program the microcontroller. (~ 10 €)
 
 ![TTL adapter](pictures/TTLAdapter.jpg)
 
@@ -22,24 +22,24 @@ Here's a list of adapters that you can use:
 ***
 
 ### RGB LED ring
-I recommend to take a ring with at least 12 LEDs. You can get those rings from [Watterott](http://www.watterott.com/de/WS2812B-RGB-Ring-12) or [Adafruit](https://www.adafruit.com/products/1643).
+I recommend to take a ring with at least 12 LEDs. You can get those rings from [Watterott](http://www.watterott.com/de/WS2812B-RGB-Ring-12) or [Adafruit](https://www.adafruit.com/products/1643). (~ 7 €)
 
 ***
 
 ### Charger
-You need a simple charger which offers **at maximum 5 V** and about 1000 mA / 1 A and one USB port. Hint: Most smartphone charger are suitable!
+You need a simple charger which offers **at maximum 5 V** and about 1000 mA / 1 A and one USB port. Hint: Most smartphone charger are suitable! (~ 10 €)
 
 ***
 
 ### Lampion
-A simple lampion made of plastic or paper; you can get them in hardware / DIY stores.
+A simple lampion made of plastic or paper; you can get them in hardware / DIY stores. (~ 10 €)
 
 ***
 
 ### Glue
-Any kind of transparent and strong glue, e.g. Uhu Kraftkleber
+Any kind of transparent and strong glue, e.g. Uhu Kraftkleber. (~ 6 €)
 
 ***
 
 ### Polyfill / polyester fiberfill (german: Füllwatte)
-For making the lamp look like a real cloud; you can also use cotton wool.
+For making the lamp look like a real cloud; you can also use cotton wool. (~ 4 €)
