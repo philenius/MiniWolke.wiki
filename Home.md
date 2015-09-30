@@ -1,3 +1,7 @@
+# Welcome to the wiki of `Mini Wolke`
+
+![MiniWolke](https://github.com/philenius/MiniWolke/wiki/pictures/MiniWolke.jpg)
+
 # How to build your own `Mini Wolke`
 
 1. Make sure you have all needed [tools and materials](https://github.com/philenius/MiniWolke/wiki/ToolsAndMaterials).
@@ -23,6 +27,8 @@
 4. Glue the polyester fiberfill onto your lampion to make it look like a real cloud.
 5. Connect the charger to the Arduino respectively to the TTL adapter (if you use an Arduino LilyPad). The microcontroller should start running the sketch you uploaded before and light up.
 
-**You're done ...**
+**Now, you should see your shiny blinking cloud ...**
+
+![MiniWolke](https://github.com/philenius/MiniWolke/wiki/pictures/MiniWolke.gif)
 
 By the way, you can string together many many RGB LED rings using the `DO` pin connecting it to the `DI` of another ring.
