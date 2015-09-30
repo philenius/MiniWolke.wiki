@@ -3,6 +3,7 @@
 * Soldering Iron and tin-solder
 
 # Materials
+The cost for all materials is approximately 55 €. 
 ### Arduino
 I suggest to buy an Arduino [LilyPad](https://www.arduino.cc/en/Main/ArduinoBoardLilyPad) as it's small, cheap and round as a lampion. You can get it for 8 € from Amazon.
 
