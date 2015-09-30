@@ -25,7 +25,10 @@
 3. Connect your Arduino with your PC. Open the Arduino sketch `ArduinoSketch.ino` from the repository in your Arduino IDE. Finally, upload the sketch to your Arduino.
 
 4. Glue the polyester fiberfill onto your lampion to make it look like a real cloud.
-5. Connect the charger to the Arduino respectively to the TTL adapter (if you use an Arduino LilyPad). The microcontroller should start running the sketch you uploaded before and light up.
+
+5. Attach the Arduino to the inside of the lampion.
+
+6. Connect the charger to the Arduino respectively to the TTL adapter (if you use an Arduino LilyPad). The microcontroller should start running the sketch you uploaded before and light up.
 
 **Now, you should see your shiny blinking cloud ...**
 
